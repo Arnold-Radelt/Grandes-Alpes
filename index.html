@@ -9,7 +9,7 @@
             --viewport-width: tan(atan2(100vw, 1px));
 
             /* Deine Formel: 614.4 / Fensterbreite + 0.4 */
-            --zoom-faktor: calc(614.4 / var(--viewport-width) + 0.4);
+            --zoom-faktor: clamp(1, calc(614.4 / var(--viewport-width) + 0.1), 2);
         }
 
         @media only screen and (min-width : 1024px) {
@@ -21,7 +21,8 @@
         }
 
         @media only screen and (max-width : 1023px) {
-            body {
+
+            iframe {
                 zoom: var(--zoom-faktor);
             }
 
