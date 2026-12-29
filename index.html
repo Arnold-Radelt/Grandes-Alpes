@@ -1,32 +1,36 @@
 <!DOCTYPE html>
 <html>
-<style>
-:root {
-  /* Entfernt die px-Einheit von 100vw, um eine reine Zahl zu erhalten */
-  --viewport-width: tan(atan2(100vw, 1px));
-  
-  /* Deine Formel: 614.4 / Fensterbreite + 0.4 */
-  --zoom-faktor: calc(614.4 / var(--viewport-width) + 0.4);
-}
 
-    @media only screen and (min-width : 1024px) {
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            /* Entfernt die px-Einheit von 100vw, um eine reine Zahl zu erhalten */
+            --viewport-width: tan(atan2(100vw, 1px));
 
-        iframe[height='300'],
-        iframe[height='1200'] {
-            display: none;
-        }
-    }
-
-    @media only screen and (max-width : 1023px) {
-        body {
-            zoom: var(--zoom-faktor);
+            /* Deine Formel: 614.4 / Fensterbreite + 0.4 */
+            --zoom-faktor: calc(614.4 / var(--viewport-width) + 0.4);
         }
 
-        iframe[height='840'] {
-            display: none;
+        @media only screen and (min-width : 1024px) {
+
+            iframe[height='300'],
+            iframe[height='1200'] {
+                display: none;
+            }
         }
-    }
-</style>
+
+        @media only screen and (max-width : 1023px) {
+            body {
+                zoom: var(--zoom-faktor);
+            }
+
+            iframe[height='840'] {
+                display: none;
+            }
+        }
+    </style>
+</head>
 
 <body>
 
