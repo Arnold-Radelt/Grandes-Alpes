@@ -40,9 +40,9 @@
 
 <body>
 
-    <h1>Unterjesingen nach Chur</h1>
+    <h1>Unterjesingen - Markdorf - Chur</h1>
 
-    <!-- 01 - von Unterjesingen nach Markdorf -->
+    <!-- A1 - von Unterjesingen nach Markdorf -->
     <iframe class="detailliert"
         src="https://www.komoot.com/tour/3418020454/embed?share_token=aoR4xdFjzBVrIk7yA12bCPPYOyT7E5fICpItwniuIbxja3Knh7&amp;hl=de&amp;layout=altimetry&amp;profile=1&amp;line=0056c4"
         width="100%" height="840" frameborder="0" scrolling="no" allow="fullscreen" allowfullscreen></iframe>
@@ -50,7 +50,7 @@
         src="https://www.komoot.com/tour/3418020454/embed?share_token=aoR4xdFjzBVrIk7yA12bCPPYOyT7E5fICpItwniuIbxja3Knh7&amp;hl=de&amp;layout=classic&amp;profile=1&amp;line=0056c4"
         width="100%" frameborder="0" scrolling="no" allow="fullscreen" allowfullscreen></iframe>
 
-    <!-- 02 - von Markdorf nach Chur -->
+    <!-- A2 - von Markdorf nach Chur -->
     <iframe class="detailliert"
         src="https://www.komoot.com/tour/3418021619/embed?share_token=amxTWJEwGx36NYbym6gLds8TYrnnaMizuQ2eqNYFXQSXRmkFXp&amp;hl=de&amp;layout=altimetry&amp;profile=1&amp;line=0056c4"
         width="100%" height="840" frameborder="0" scrolling="no" allow="fullscreen" allowfullscreen></iframe>
@@ -60,18 +60,20 @@
 
     <p>&nbsp;</p>
 
-    <script>
-        document.querySelectorAll('iframe.kurz').forEach((iframe) => {
-            iframe.addEventListener('load', () => {
-                const style = iframe.contentDocument.createElement('style');
-                style.textContent = `
-                        div.js-scrollable > div:nth-child(2) > div > div > div:nth-child(2) > a > div > div:nth-child(2) { width: 50%; }
-                    `;
-                iframe.contentDocument.head.appendChild(style);
-            });
-        });
+    <h1>Chur - Disentis - </h1>
 
-    </script>
+    <!-- B1: Chur - Disentis -->
+    <iframe class="detailliert"
+        src="https://www.komoot.com/tour/3418027190/embed?share_token=arf850Ky4uBO5dZM2I5cZmKEKXwcPGamEHV8dlfG7UqHAsLS8y&amp;hl=de&amp;layout=altimetry&amp;profile=1&amp;line=4f6814"
+        width="100%" height="840" frameborder="0" scrolling="no" allow="fullscreen" allowfullscreen></iframe>
+
+    <iframe class="kurz"
+        src="https://www.komoot.com/tour/3418027190/embed?share_token=arf850Ky4uBO5dZM2I5cZmKEKXwcPGamEHV8dlfG7UqHAsLS8y&amp;hl=de&amp;layout=classic&amp;profile=1&amp;line=4f6814"
+        width="100%" frameborder="0" scrolling="no" allow="fullscreen" allowfullscreen></iframe>
+
+
+    <p>&nbsp;</p>
+
 </body>
 
 </html>
