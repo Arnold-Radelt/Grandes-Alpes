@@ -12,10 +12,19 @@
             --zoom-faktor: clamp(1, calc(409.6 / var(--viewport-width) + 0.4), 1.2);
         }
 
-        h1 {
-            font-size: 1.2em;
+        body {
+            font: 16px Inter, Nunito, Manrope, Arial;
         }
 
+        h1 {
+            font: 1.4em/1.6em 'Josefin Sans', Nunito, Verdana;
+            color: white;
+            background-color: #3C7D22 /* #83B82E; */
+        }
+
+        h1, p {
+            padding-left: 20px;
+        }
         @media only screen and (min-width : 1024px) {
 
             iframe.kurz {
@@ -41,6 +50,7 @@
 <body>
 
     <h1>Unterjesingen - Markdorf - Chur</h1>
+    <p>2 Tage - 264 km - &nearr;1560 m &searr;1350 m</p>
 
     <!-- A1 - von Unterjesingen nach Markdorf -->
     <iframe class="detailliert"
@@ -61,6 +71,7 @@
     <p>&nbsp;</p>
 
     <h1>Chur - Disentis - Andermatt - Brig - Genfersee</h1>
+    <p>4 Tage - 340 km - &nearr;4190 m &searr;4380 m</p>
 
     <!-- B1: Chur - Disentis -->
     <iframe class="detailliert"
